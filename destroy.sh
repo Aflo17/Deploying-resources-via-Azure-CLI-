@@ -1,0 +1,1 @@
+az group delete --name azclidemo-rg --yes --no-wait
